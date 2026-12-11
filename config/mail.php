@@ -2,6 +2,8 @@
 
 return [
 
+    'contact_to' => env('CONTACT_MAIL_TO', 'info@guvenemlak.example'),
+
     /*
     |--------------------------------------------------------------------------
     | Default Mailer
